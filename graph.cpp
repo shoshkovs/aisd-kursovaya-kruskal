@@ -13,7 +13,6 @@ Graph::Graph(const DynamicArray<std::string>& vertexNames,
     buildIncidenceMatrix();
 }
 
-// берём только верхний треугольник и отражаем его, чтобы матрица была симметричной
 void Graph::buildAdjacencyMatrix(const DynamicArray<DynamicArray<int>>& weights) {
     int count = vertexNames_.size();
     for (int i = 0; i < count; i++) {
@@ -43,7 +42,6 @@ void Graph::buildAdjacencyLists() {
     }
 }
 
-// столбец = ребро, в строках его концов записан вес ребра
 void Graph::buildIncidenceMatrix() {
     int count = vertexCount();
     for (int i = 0; i < count; i++) {
@@ -138,7 +136,6 @@ DynamicArray<int> Graph::depthFirstOrder(int startVertex) const {
         visited[current] = true;
         order.pushBack(current);
         const DynamicArray<AdjacentVertex>& adjacent = neighbors(current);
-        // кладём соседей с конца, чтобы первым достался сосед с меньшим номером
         for (int i = adjacent.size() - 1; i >= 0; i--) {
             if (!visited[adjacent[i].vertex]) {
                 stack.push(adjacent[i].vertex);
@@ -148,7 +145,6 @@ DynamicArray<int> Graph::depthFirstOrder(int startVertex) const {
     return order;
 }
 
-// оба обхода из вершины 0 должны дойти до всех вершин
 bool Graph::isConnected() const {
     int count = vertexCount();
     if (count == 0) {
@@ -179,7 +175,6 @@ SpanningTree findMinimumSpanningTree(const Graph& graph) {
         if (tree.edges.size() == graph.vertexCount() - 1) {
             break;
         }
-        // ребро берём, только если его концы ещё в разных компонентах
         if (components.unite(edges[i].from, edges[i].to)) {
             tree.edges.pushBack(edges[i]);
             tree.totalWeight += edges[i].weight;

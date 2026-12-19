@@ -11,7 +11,6 @@ void mergeHalves(DynamicArray<T>& items, int left, int middle, int right,
     int rightIndex = middle;
 
     while (leftIndex < middle && rightIndex < right) {
-        // при равенстве берём элемент слева, поэтому сортировка устойчивая
         if (isLess(items[rightIndex], items[leftIndex])) {
             merged.pushBack(items[rightIndex]);
             rightIndex++;

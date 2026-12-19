@@ -20,7 +20,6 @@ struct SpanningTree {
     int totalWeight;
 };
 
-// неориентированный взвешенный граф, хранится сразу в трёх видах
 class Graph {
     DynamicArray<std::string> vertexNames_;
     DynamicArray<DynamicArray<int>> adjacencyMatrix_;

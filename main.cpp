@@ -73,7 +73,6 @@ bool readVertexNames(GraphInput& input, std::string& error) {
     return true;
 }
 
-// сначала читаем все строки матрицы, потом разбираем их по порядку
 bool readWeights(GraphInput& input, std::string& error) {
     int count = input.vertexNames.size();
     DynamicArray<std::string> rows;
