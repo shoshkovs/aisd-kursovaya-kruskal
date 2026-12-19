@@ -1,0 +1,6 @@
+main
+main_asan
+*.dSYM/
+*.o
+.DS_Store
+__pycache__/
