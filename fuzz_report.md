@@ -1,17 +1,17 @@
 # Kruskal MST fuzzing report
 
-- Generated: 2026-12-20 00:22:37
+- Generated: 2026-12-20 00:23:55
 - Platform: `linux` (executable suffix `(none)`)
-- **MD5 of all C++ files: `503f0c50caf478057b5a08095e089590`** (8 files)
+- **MD5 of all C++ files: `be183d34f0698e73d6b3b31bdf6a863c`** (8 files)
 - Executable: `main`
-- Executable MD5: `8309070e5218c81a9cdf592f98a37027` (173992 bytes)
+- Executable MD5: `5d140dfb953b3640f51b428a95aa116a` (174024 bytes)
 - Compiled with: `g++ -std=c++11 -g main.cpp graph.cpp -o main`
 - Reference: Python oracle implementing the same contract (adjacency matrix -> Kruskal MST)
 - Random seed: `20261021` (re-run with `--seed 20261021` to reproduce)
 - Fuzz runs requested: 1000 (max vertices 12)
 - Generated graphs: avg vertices 6.47 (max 12), avg edges 10.91 (max 36)
 - Per-run timeout: 5s
-- Duration: 1.60s
+- Duration: 1.69s
 
 ## Verdict
 
@@ -32,22 +32,22 @@
 
 ## C++ files hashed (MD5)
 
-Aggregate MD5 of all C++ files: **`503f0c50caf478057b5a08095e089590`**
+Aggregate MD5 of all C++ files: **`be183d34f0698e73d6b3b31bdf6a863c`**
 
 | File | Size (bytes) | MD5 |
 | --- | --- | --- |
-| `DisjointSetUnion.h` | 1465 | `88747e1aebda363b504aed985909acdc` |
+| `DisjointSetUnion.h` | 1227 | `37069e8a99c40016d534cff16b899d19` |
 | `DynamicArray.h` | 2294 | `57462a43876d2c48588f143d913ea34a` |
-| `MergeSort.h` | 1586 | `34e06aa955782d7d307ba70ceb2e6254` |
-| `Queue.h` | 540 | `414f32b6b08ebff89d9176f0fd74f343` |
+| `MergeSort.h` | 1454 | `13ca3ac0ed14b4ba3c41461b681825fe` |
+| `Queue.h` | 420 | `c99290e4c50781513fc85185b1e36de7` |
 | `Stack.h` | 379 | `e236c5cc527707b6e896f710e40b93d5` |
-| `graph.cpp` | 5820 | `5ddbcd1e0db11f834cab166eed7d9ec7` |
-| `graph.h` | 1466 | `97e1270066faf149bee25baf23365270` |
-| `main.cpp` | 4625 | `6a9db0324fbdbe372e953083456e9043` |
+| `graph.cpp` | 5209 | `4ad99eac60b8851e119fd399c960521f` |
+| `graph.h` | 1346 | `ba9ede8d549f6e2da18cceb4a7871c4b` |
+| `main.cpp` | 4503 | `5aab229895a339f627a36356a414fcf9` |
 
 | Artifact | Size (bytes) | MD5 |
 | --- | --- | --- |
-| `main` (executable) | 173992 | `8309070e5218c81a9cdf592f98a37027` |
+| `main` (executable) | 174024 | `5d140dfb953b3640f51b428a95aa116a` |
 
 ## Default bound test examples
 

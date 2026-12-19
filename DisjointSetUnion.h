@@ -19,7 +19,6 @@ public:
         while (parent_[root] != root) {
             root = parent_[root];
         }
-        // сжатие пути: все вершины по пути подвешиваем прямо к корню
         while (parent_[element] != root) {
             int next = parent_[element];
             parent_[element] = root;
@@ -34,7 +33,6 @@ public:
         if (firstRoot == secondRoot) {
             return false;
         }
-        // объединение по рангу: низкое дерево подвешиваем к высокому
         if (rank_[firstRoot] < rank_[secondRoot]) {
             parent_[firstRoot] = secondRoot;
         } else if (rank_[firstRoot] > rank_[secondRoot]) {

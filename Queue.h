@@ -3,7 +3,6 @@
 
 #include "DynamicArray.h"
 
-// элементы не удаляются, голова очереди просто сдвигается вперёд
 template <typename T>
 class Queue {
     DynamicArray<T> items_;
